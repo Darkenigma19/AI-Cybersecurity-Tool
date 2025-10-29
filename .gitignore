@@ -1,0 +1,12 @@
+# create a .gitignore
+cat > .gitignore <<'EOF'
+__pycache__/
+*.pyc
+*.pkl
+data/*.pcap
+data/*.pcapng
+.vscode/
+.env
+.envrc
+models/
+EOF
